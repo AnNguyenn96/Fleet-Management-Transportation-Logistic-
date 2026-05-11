@@ -86,7 +86,11 @@ Applied KPI cards, formatting, and layout principles to create a clear and user-
 ---
 
 ## 🔍 Business Insights
-
+<p align="center">
+    <img src="Transportation dashboard.png" alt="Employee Analysis" style="border-radius: 10px;">
+    </br>
+    
+</p>
 ### Labour costs are primarily driven by wages
 Wages account for **56%** of total labour costs ($15,100 out of $27,200), indicating a strong reliance on trip-based or hourly compensation.
 
