@@ -95,8 +95,8 @@ Applied KPI cards, formatting, and layout principles to create a clear and user-
 ### Labour costs are primarily driven by wages
 Wages account for **56%** of total labour costs ($15,100 out of $27,200), indicating a strong reliance on trip-based or hourly compensation.
 
-### Driver workload is evenly distributed
-Antoni and Jason each generated **$5,600**, suggesting that work is allocated relatively evenly across drivers.
+### Driver earnings were relatively consistent across key drivers.
+Antoni and Jason each generated **$5,600**, , suggesting a balanced allocation of labour costs.
 
 ### Close trips dominate operations
 Close trips represent **16 out of 24 trips (67%)**, showing that most transportation activity occurs on short-distance routes.
